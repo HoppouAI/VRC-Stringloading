@@ -2,6 +2,23 @@
  "title": "Break-n-Haul",
  "updates": [
   {
+   "version": "1.5.7",
+   "date": "2026-11-28",
+   "title": "Quest Performance",
+   "summary": "Much better frame rate on Quest and phones, and fixes from your bug reports.",
+   "changed": [
+    "Much better frame rate on Quest standalone and phones. Walls, floors, props, gear skins and ride paint cost far less to draw there. On our test phone the hideout went from about 30 fps to 60 and a farm job from about 29 to 45",
+    "The night sky, pool water and the fountain cost less on Quest and phones too",
+    "PC looks the same as before",
+    "The game does less work every frame on every platform. Gear on the shelf, doors, windows and climb spots far from you, sleeping residents and an empty belt don't do work until something happens to them"
+   ],
+   "fixed": [
+    "A resident, guard or cop walking over small loot on the floor could press it through the floor and out of the map. Loot on the floor passes under their feet now",
+    "The bank's CCTV and vault keypads showed the typed code and the OK label in the middle of the pad instead of on the screen and the OK key. The code notes and the camera and laser button labels were off their spot too. They're back where they belong",
+    "Loot dropped out of a bag could hang in the air until you grabbed it again. It falls like it's supposed to now"
+   ]
+  },
+  {
    "version": "1.5.6",
    "date": "2026-11-26",
    "title": "Getaway Update",
