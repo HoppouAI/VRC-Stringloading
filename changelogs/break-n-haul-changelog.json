@@ -2,6 +2,27 @@
  "title": "Break-n-Haul",
  "updates": [
   {
+   "version": "1.6.0",
+   "date": "2026-12-06",
+   "title": "Santa's Workshop",
+   "summary": "A holiday job is up on the whiteboards: rob Santa's house and the toy workshop out back. There's also disconnect protection and fixes from your bug reports.",
+   "added": [
+    "Santa's Workshop, a holiday Uptown job. Santa and Mrs. Claus are asleep upstairs, three cameras watch the workshop and the best of it is locked in his office. It's only around until the end of January",
+    "A workshop elf on the night shift. If he sees you he runs to wake Santa and Mrs. Claus, and if nobody can be woken he calls the cops himself. Knock him out and he naps for 5 minutes. Elf voice by Sketch494",
+    "Christmas loot: Presents, Teddy Bears, Toy Soldiers, Nutcrackers, Rocking Horses, Toy Train Sets, Snow Globes, Sleigh Bells, the Naughty List, Santa's Sack and Santa's Sleigh. The sleigh is worth $12,000 and weighs 900 kg, so it needs the Delivery Truck or bigger",
+    "Disconnect protection. If you drop out in the middle of a job your spot is held for 5 minutes. Come back in time and you're back on the job. If the job ends before you're back, you still get your cut when you rejoin that instance"
+   ],
+   "fixed": [
+    "Tight Squeeze didn't let the duffel take heavier loot. It takes loot up to 37 kg now like the course says",
+    "Jewelry in the bank's deposit boxes could be grabbed with the box door still locked. The door has to be open now",
+    "The bank supply room and diner storeroom doors locked on about half of all jobs and nothing could open them. They have a keyhole now, so the lockpick works on them",
+    "Clicking in VRChat's menus or the Tab menu on desktop used or dropped your gear. It doesn't anymore",
+    "A guard, cook or waitress who woke up from a knockout searched the whole map for the rest of the job. They search for about 40 seconds and then go back to their rounds",
+    "VR players couldn't climb from the ladder into an upstairs window. The ladder has a grip at the very top now, and ducking while you climb through doesn't put your head in the wall",
+    "On desktop with a bag in your hand you couldn't pick up things that don't go in a bag, like picture frames. A click picks them up with your free hand now"
+   ]
+  },
+  {
    "version": "1.5.7",
    "date": "2026-11-28",
    "title": "Quest Performance",
