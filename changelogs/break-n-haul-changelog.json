@@ -2,6 +2,16 @@
  "title": "Break-n-Haul",
  "updates": [
   {
+   "version": "1.6.1",
+   "date": "2026-12-09",
+   "title": "Loft Stairs Fix",
+   "summary": "Fixes from your bug reports on Santa's Workshop and the VR belt.",
+   "fixed": [
+    "You couldn't get up the stairs to the loft in Santa's workshop, the roof was too low over the top step. The stairs stand out from the wall now and you can walk up them like you are supposed to",
+    "In VR, throwing something small could put it on your belt instead. A throw is a throw now, and only the hand that let go counts for the belt"
+   ]
+  },
+  {
    "version": "1.6.0",
    "date": "2026-12-06",
    "title": "Santa's Workshop",
