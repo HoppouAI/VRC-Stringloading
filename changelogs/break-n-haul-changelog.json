@@ -13,6 +13,7 @@
    ],
    "fixed": [
     "This board was stuck on version 1.2.1 for anyone with untrusted URLs turned off. It loads for everyone now",
+    "Empty belts came off and sat on the floor or wherever the player last was. They stay on you now, with or without gear on them",
     "In VR, your belt gear could be grabbed from way too far away, so you got a tool when you reached for loot. Your hand has to be right at it now",
     "In VR, the Santa's Workshop breaker and loot could be reached through the walls, and so could the shutter switch in the pawn shop and the garage door buttons in the mansion",
     "In VR, leaning your head through a locked door or window let you unlock it from the outside"
