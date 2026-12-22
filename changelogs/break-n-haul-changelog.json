@@ -3,13 +3,14 @@
  "updates": [
   {
    "version": "1.6.2",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "title": "Night School and VR Fixes",
    "summary": "Fixes from your bug reports on the night school board, the VR belt and this changelog.",
    "changed": [
     "The night school board tells you when a course you graduated is switched off because it's from another major, with a button right there to switch to it",
     "The pawn shop shutter and the mansion garage doors have new sounds, recorded from a real electric shutter",
-    "The Double Major card in the Back Room explains better what it does"
+    "The Double Major card in the Back Room explains better what it does",
+    "The download on Quest and phones is about 17 MB smaller"
    ],
    "fixed": [
     "This board was stuck on version 1.2.1 for anyone with untrusted URLs turned off. It loads for everyone now",
