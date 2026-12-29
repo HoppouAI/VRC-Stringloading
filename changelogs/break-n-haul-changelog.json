@@ -2,6 +2,24 @@
  "title": "Break-n-Haul",
  "updates": [
   {
+   "version": "1.6.3",
+   "date": "2026-12-31",
+   "title": "Santa Went Home",
+   "summary": "The holiday job is over, plus fixes from your bug reports.",
+   "changed": [
+    "Santa's Workshop is closed. Cash you made there and your total time still count",
+    "The plan board tells you which major your courses are from",
+    "Totally Natural Gains asks for 3 giant things now instead of a monster truck"
+   ],
+   "fixed": [
+    "Totally Natural Gains and Heavy Hitter were locked for everyone, the monster truck they asked for was never in any job",
+    "In VR, having one hand at your belt let the other hand grab tools off it from far away",
+    "Tall avatars on desktop could not knock out anyone lying in bed",
+    "The Lowboy Showroom note on the rides board ran into its pin and the text under it",
+    "The times page crossed out the last job on the list"
+   ]
+  },
+  {
    "version": "1.6.2",
    "date": "2026-12-22",
    "title": "Night School and VR Fixes",
