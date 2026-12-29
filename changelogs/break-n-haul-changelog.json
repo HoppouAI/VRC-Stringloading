@@ -2,11 +2,13 @@
  "title": "Break-n-Haul",
  "updates": [
   {
-   "version": "1.6.3",
+   "version": "1.7.0",
    "date": "2026-12-31",
-   "title": "Santa Went Home",
-   "summary": "The holiday job is over, plus fixes from your bug reports.",
+   "title": "The Art Museum",
+   "summary": "A new job, a new contract, and fixes from your bug reports.",
    "changed": [
+    "New job: the Art Museum. Three floors, three guards and a giant diamond behind lasers and locked glass",
+    "New contract: Masterpiece, $500,000 on the contracts board, opens the Art Museum",
     "Santa's Workshop is closed. Cash you made there and your total time still count",
     "The plan board tells you which major your courses are from",
     "Totally Natural Gains asks for 3 giant things now instead of a monster truck"
