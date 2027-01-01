@@ -2,6 +2,23 @@
  "title": "Break-n-Haul",
  "updates": [
   {
+   "version": "1.7.1",
+   "date": "2026-12-31",
+   "title": "Museum Loot and Fixes",
+   "summary": "More to steal in the Art Museum, changes to the new guns, and fixes from your bug reports.",
+   "changed": [
+    "21 more pictures in the Art Museum can be stolen, $2,000 each. They're bolted to the wall, so get them loose with a wrench or hammer first",
+    "The 5 big statues in the museum can be stolen too, $10,000 each. They're bolted down and really heavy, so bring a friend",
+    "The Grapple Gun and Tranq Gun go on your belt first when a job starts, instead of landing on the ground",
+    "People you hit with a dart wake up confused now. They only call the cops if they saw you before the dart"
+   ],
+   "fixed": [
+    "The instance master couldn't hold paintings and some other loot, it dropped right out of their hands",
+    "On desktop, things still bolted to the wall could go in a bag, and then nobody else could grab them. They have to be loose first now",
+    "You could see inside the wall around the museum's dome windows from the roof"
+   ]
+  },
+  {
    "version": "1.7.0",
    "date": "2026-12-31",
    "title": "The Art Museum",
