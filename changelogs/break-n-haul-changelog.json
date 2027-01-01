@@ -2,6 +2,15 @@
  "title": "Break-n-Haul",
  "updates": [
   {
+   "version": "1.7.2",
+   "date": "2027-01-01",
+   "title": "Diamond Case Fix",
+   "summary": "A quick fix for the giant diamond in the Art Museum.",
+   "fixed": [
+    "The giant diamond could be taken out of its case without opening it, with a bag or by reaching through the glass in VR. You need the keycard and the code now, like you're supposed to"
+   ]
+  },
+  {
    "version": "1.7.1",
    "date": "2026-12-31",
    "title": "Museum Loot and Fixes",
