@@ -4,10 +4,12 @@
   {
    "version": "1.7.2",
    "date": "2027-01-01",
-   "title": "Diamond Case Fix",
-   "summary": "A quick fix for the giant diamond in the Art Museum.",
+   "title": "Museum Fixes",
+   "summary": "Quick fixes for the giant diamond and the statues in the Art Museum.",
    "fixed": [
-    "The giant diamond could be taken out of its case without opening it, with a bag or by reaching through the glass in VR. You need the keycard and the code now, like you're supposed to"
+    "The giant diamond could be taken out of its case without opening it, with a bag or by reaching through the glass in VR. You need the keycard and the code now, like you're supposed to",
+    "The museum statues didn't count for homework that asks for big or heavy things, like Statue Mode. They do now",
+    "Art History Minor didn't pay extra for museum pictures, statues and the Old Master, and the Old Master didn't count for its homework"
    ]
   },
   {
