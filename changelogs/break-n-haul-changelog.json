@@ -6,6 +6,9 @@
    "date": "2027-01-01",
    "title": "Museum Fixes",
    "summary": "Quick fixes for the giant diamond and the statues in the Art Museum.",
+   "changed": [
+    "Statue Mode's homework counts all the big furniture now, like couches, beds, desks, bookshelves, pianos and arcade cabinets"
+   ],
    "fixed": [
     "The giant diamond could be taken out of its case without opening it, with a bag or by reaching through the glass in VR. You need the keycard and the code now, like you're supposed to",
     "The museum statues didn't count for homework that asks for big or heavy things, like Statue Mode. They do now",
