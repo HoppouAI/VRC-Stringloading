@@ -2,6 +2,23 @@
  "title": "Break-n-Haul",
  "updates": [
   {
+   "version": "1.7.3",
+   "date": "2027-01-01",
+   "title": "Lobby and Wall Fixes",
+   "summary": "Fixes from your bug reports, and a lobby that does less work for no reason.",
+   "changed": [
+    "The Art Museum's job info tells you where to look for the keycard and the code now",
+    "The yellow notes with codes on them glow a little on every map, so they're easier to find",
+    "Night School homework about the cops says what it actually counts now: jobs you finish where the cops got called"
+   ],
+   "fixed": [
+    "The spare Tranq Guns kept falling under the hideout nonstop, which slowed the game down for everyone. They stay put now",
+    "Chairs and loot got knocked around when people walked past, but only with more than one person in the lobby. That shouldn't happen anymore",
+    "VR players could step through a wall to use breakers, shutter and garage switches, security buttons, and door and window latches",
+    "You could reach the loot in the farm's barn through its walls"
+   ]
+  },
+  {
    "version": "1.7.2",
    "date": "2027-01-01",
    "title": "Museum Fixes",
